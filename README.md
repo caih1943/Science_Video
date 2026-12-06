@@ -16,7 +16,7 @@ Science_Video/
 └── videos/            # 影片 MP4 文件目录（含系列子文件夹）
 ```
 
-## 🎥 视频内容列表 (共 186 个精选视频)
+## 🎥 视频内容列表 (共 195 个精选视频)
 
 | 视频分类 | 视频名称 | 播放源 |
 | :--- | :--- | :--- |
@@ -204,8 +204,17 @@ Science_Video/
 | **科普昆虫系列** | 蝴蝶翅膀上的蓝色，是怎么来的？ | 本地 MP4 |
 |  | 树上长出的“假果子”：五倍子与战火中的昆虫密码 | 本地 MP4 |
 |  | 从独行“绿蚂蚱”到遮天蝗灾：蝗虫变身的秘密与百年治蝗密码 | 本地 MP4 |
+|  | 稻田里的隐形杀手：水稻螟虫与江浙测报之路 | 本地 MP4 |
+|  | 无烟的森林火灾：松毛虫暴发之谜与林海生态保卫战 | 本地 MP4 |
+|  | 筑起地下迷宫的建筑害虫：白蚁的秘密 | 本地 MP4 |
+|  | 害虫的综合防治和昆虫分类学 | 本地 MP4 |
+|  | Where Does the Blue on a Butterfly's Wings Come From? (English) | 本地 MP4 |
 |  | The "False Fruit" on the Tree: Chinese Gallnuts (English) | 本地 MP4 |
 |  | The Secret of Locust Transformation (English) | 本地 MP4 |
+|  | The Invisible Killers in the Rice Paddies: Rice Stem Borers (English) | 本地 MP4 |
+|  | The Smokeless Forest Fire: Pine Caterpillar Outbreaks (English) | 本地 MP4 |
+|  | The Underground Labyrinth Builders: Secrets of Termites (English) | 本地 MP4 |
+|  | Integrated Pest Management and Insect Taxonomy (English) | 本地 MP4 |
 
 ## 🚀 如何在本地运行
 1. 克隆或下载本仓库至本地电脑。
