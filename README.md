@@ -16,7 +16,7 @@ Science_Video/
 └── videos/            # 影片 MP4 文件目录（含系列子文件夹）
 ```
 
-## 🎥 视频内容列表 (共 195 个精选视频)
+## 🎥 视频内容列表 (共 200 个精选视频)
 
 | 视频分类 | 视频名称 | 播放源 |
 | :--- | :--- | :--- |
@@ -215,6 +215,11 @@ Science_Video/
 |  | The Smokeless Forest Fire: Pine Caterpillar Outbreaks (English) | 本地 MP4 |
 |  | The Underground Labyrinth Builders: Secrets of Termites (English) | 本地 MP4 |
 |  | Integrated Pest Management and Insect Taxonomy (English) | 本地 MP4 |
+| **科学先驱** | 《中国近代科学先驱》第一集：竺可桢 | 本地 MP4 |
+|  | Pioneers of Modern Chinese Science Ep. 1: Zhu Kezhen (English) | 本地 MP4 |
+|  | 昆虫学宗师：蔡邦华（1902–1983）（封面配乐最终版） | 本地 MP4 |
+|  | 蔡邦华院士诞辰 110 周年纪念活动（封面配乐版） | 本地 MP4 |
+|  | 蔡邦华院士诞辰 110 周年纪念活动 | 本地 MP4 |
 
 ## 🚀 如何在本地运行
 1. 克隆或下载本仓库至本地电脑。
