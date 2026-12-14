@@ -217,7 +217,7 @@ Science_Video/
 |  | Integrated Pest Management and Insect Taxonomy (English) | 本地 MP4 |
 | **科学先驱** | 《中国近代科学先驱》第一集：竺可桢 | 本地 MP4 |
 |  | Pioneers of Modern Chinese Science Ep. 1: Zhu Kezhen (English) | 本地 MP4 |
-|  | 昆虫学宗师：蔡邦华（1902–1983）（封面配乐最终版） | 本地 MP4 |
+|  | 我的父亲昆虫学家蔡邦华 | 本地 MP4 |
 |  | 蔡邦华院士诞辰 110 周年纪念活动（封面配乐版） | 本地 MP4 |
 |  | 蔡邦华院士诞辰 110 周年纪念活动 | 本地 MP4 |
 
