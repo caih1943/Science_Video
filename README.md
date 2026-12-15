@@ -16,7 +16,7 @@ Science_Video/
 └── videos/            # 影片 MP4 文件目录（含系列子文件夹）
 ```
 
-## 🎥 视频内容列表 (共 200 个精选视频)
+## 🎥 视频内容列表 (共 206 个精选视频)
 
 | 视频分类 | 视频名称 | 播放源 |
 | :--- | :--- | :--- |
@@ -182,6 +182,11 @@ Science_Video/
 |  | Google Gemini 最新更新（六）：Gemini Notebook 笔记本变身研究工作站 | 本地 MP4 |
 |  | Google Gemini 最新更新（七）：Gemini 4 Neon 中间档，够强也够快 | 本地 MP4 |
 |  | Google Gemini 最新更新（八）：Genie 4 边走边改的世界 | 本地 MP4 |
+|  | 什么是 AI Agent？（重制版）聊天机器人只会回答，Agent 会把活干完 | 本地 MP4 |
+|  | Gemini 4：从回答问题到组团干活（AI Agent 科普二） | 本地 MP4 |
+|  | AI 复原圆明园：像真的，不等于真的（AI Agent 科普三） | 本地 MP4 |
+|  | Did AI Crack the Riemann Hypothesis? (Part 1) — A 167-Year-Old Problem | 本地 MP4 |
+|  | Did AI Crack the Riemann Hypothesis? (Part 2) — A Proof No One Can Read | 本地 MP4 |
 | **《古典音乐赏析》** | 古典音乐赏析（一）：莫扎特《G大调弦乐小夜曲》（动感版） | 本地 MP4 |
 |  | 古典音乐赏析（二）：德里戈《小夜曲》（杨秉荪版） | 本地 MP4 |
 |  | 古典音乐赏析（三）：托塞利《叹息小夜曲》 | 本地 MP4 |
@@ -201,25 +206,26 @@ Science_Video/
 | **健康项目** | 健康跟练：防跌倒每日 3 到 5 分钟跟着练 | 本地 MP4 |
 |  | 扶墙踮脚跟练：每天 3 分钟激活下肢循环 | 本地 MP4 |
 |  | 防跌倒跟练（亲身经历版）：每天 3 到 5 分钟 | 本地 MP4 |
-| **科普昆虫系列** | 蝴蝶翅膀上的蓝色，是怎么来的？ | 本地 MP4 |
-|  | 树上长出的“假果子”：五倍子与战火中的昆虫密码 | 本地 MP4 |
-|  | 从独行“绿蚂蚱”到遮天蝗灾：蝗虫变身的秘密与百年治蝗密码 | 本地 MP4 |
-|  | 稻田里的隐形杀手：水稻螟虫与江浙测报之路 | 本地 MP4 |
-|  | 无烟的森林火灾：松毛虫暴发之谜与林海生态保卫战 | 本地 MP4 |
-|  | 筑起地下迷宫的建筑害虫：白蚁的秘密 | 本地 MP4 |
-|  | 害虫的综合防治和昆虫分类学 | 本地 MP4 |
-|  | Where Does the Blue on a Butterfly's Wings Come From? (English) | 本地 MP4 |
-|  | The "False Fruit" on the Tree: Chinese Gallnuts (English) | 本地 MP4 |
-|  | The Secret of Locust Transformation (English) | 本地 MP4 |
-|  | The Invisible Killers in the Rice Paddies: Rice Stem Borers (English) | 本地 MP4 |
-|  | The Smokeless Forest Fire: Pine Caterpillar Outbreaks (English) | 本地 MP4 |
-|  | The Underground Labyrinth Builders: Secrets of Termites (English) | 本地 MP4 |
-|  | Integrated Pest Management and Insect Taxonomy (English) | 本地 MP4 |
-| **科学先驱** | 《中国近代科学先驱》第一集：竺可桢 | 本地 MP4 |
-|  | Pioneers of Modern Chinese Science Ep. 1: Zhu Kezhen (English) | 本地 MP4 |
-|  | 我的父亲昆虫学家蔡邦华 | 本地 MP4 |
+| **科普昆虫系列** | 第一集：蝴蝶翅膀上的蓝色，是怎么来的？ | 本地 MP4 |
+|  | 第二集：树上长出的“假果子”：五倍子与战火中的昆虫密码 | 本地 MP4 |
+|  | 第三集：从独行“绿蚂蚱”到遮天蝗灾：蝗虫变身的秘密与百年治蝗密码 | 本地 MP4 |
+|  | 第四集：稻田里的隐形杀手：水稻螟虫与江浙测报之路 | 本地 MP4 |
+|  | 第五集：无烟的森林火灾：松毛虫暴发之谜与林海生态保卫战 | 本地 MP4 |
+|  | 第六集：筑起地下迷宫的建筑害虫：白蚁的秘密 | 本地 MP4 |
+|  | 第七集：害虫的综合防治和昆虫分类学 | 本地 MP4 |
+|  | 第八集：我的父亲昆虫学家蔡邦华 | 本地 MP4 |
+|  | Ep. 1: Where Does the Blue on a Butterfly's Wings Come From? (English) | 本地 MP4 |
+|  | Ep. 2: The "False Fruit" on the Tree: Chinese Gallnuts (English) | 本地 MP4 |
+|  | Ep. 3: The Invisible Killers in the Rice Paddies: Rice Stem Borers (English) | 本地 MP4 |
+|  | Ep. 4: The Secret of Locust Transformation (English) | 本地 MP4 |
+|  | Ep. 5: The Smokeless Forest Fire: Pine Caterpillar Outbreaks (English) | 本地 MP4 |
+|  | Ep. 6: The Underground Labyrinth Builders: Secrets of Termites (English) | 本地 MP4 |
+|  | Ep. 7: Integrated Pest Management and Insect Taxonomy (English) | 本地 MP4 |
+|  | Ep. 8: My Father: Entomologist Cai Banghua (English) | 本地 MP4 |
 |  | 蔡邦华院士诞辰 110 周年纪念活动（封面配乐版） | 本地 MP4 |
 |  | 蔡邦华院士诞辰 110 周年纪念活动 | 本地 MP4 |
+| **科学先驱** | 《中国近代科学先驱》第一集：竺可桢 | 本地 MP4 |
+|  | Pioneers of Modern Chinese Science Ep. 1: Zhu Kezhen (English) | 本地 MP4 |
 
 ## 🚀 如何在本地运行
 1. 克隆或下载本仓库至本地电脑。
