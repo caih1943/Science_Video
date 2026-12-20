@@ -16,7 +16,7 @@ Science_Video/
 └── videos/            # 影片 MP4 文件目录（含系列子文件夹）
 ```
 
-## 🎥 视频内容列表 (共 207 个精选视频)
+## 🎥 视频内容列表 (共 243 个精选视频)
 
 | 视频分类 | 视频名称 | 播放源 |
 | :--- | :--- | :--- |
@@ -227,6 +227,42 @@ Science_Video/
 | **科学先驱** | 《中国近代科学先驱》第一集：竺可桢 | 本地 MP4 |
 |  | Pioneers of Modern Chinese Science Ep. 1: Zhu Kezhen (English) | 本地 MP4 |
 | **好文欣赏** | 《颐和园》——林徽因（好文欣赏系列 一） | 本地 MP4 |
+| **燕京八景** | 第一集：蓟门烟树（升级版） | 本地 MP4 |
+|  | 第二集：卢沟晓月（升级版） | 本地 MP4 |
+|  | 第三集：金台夕照（升级版） | 本地 MP4 |
+|  | 第四集：琼岛春阴（升级版） | 本地 MP4 |
+|  | 第五集：太液秋风（升级版） | 本地 MP4 |
+|  | 第六集：西山晴雪（升级版） | 本地 MP4 |
+|  | 第七集：玉泉趵突（升级版） | 本地 MP4 |
+|  | 第八集：居庸叠翠（升级版） | 本地 MP4 |
+|  | Ep. 1: Misty Trees at Jimen Gate (English) | 本地 MP4 |
+|  | Ep. 2: Morning Moon at Lugou Bridge (English) | 本地 MP4 |
+|  | Ep. 3: Golden Terrace in the Evening Glow (English) | 本地 MP4 |
+|  | Ep. 4: Spring Shade on Jade Islet (English) | 本地 MP4 |
+|  | Ep. 5: Autumn Breeze over Taiye Pool (English) | 本地 MP4 |
+|  | Ep. 6: Clear Snow on the Western Hills (English) | 本地 MP4 |
+|  | Ep. 7: Gushing Spring at Jade Fountain (English) | 本地 MP4 |
+|  | Ep. 8: Layered Green at Juyong Pass (English) | 本地 MP4 |
+| **西湖十景** | 第一集：苏堤春晓（升级版） | 本地 MP4 |
+|  | 第二集：柳浪闻莺（升级版） | 本地 MP4 |
+|  | 第三集：花港观鱼（升级版） | 本地 MP4 |
+|  | 第四集：曲院风荷（升级版） | 本地 MP4 |
+|  | 第五集：平湖秋月（升级版） | 本地 MP4 |
+|  | 第六集：三潭印月（升级版） | 本地 MP4 |
+|  | 第七集：双峰插云（升级版） | 本地 MP4 |
+|  | 第八集：雷峰夕照（升级版） | 本地 MP4 |
+|  | 第九集：南屏晚钟（升级版） | 本地 MP4 |
+|  | 第十集：断桥残雪（升级版） | 本地 MP4 |
+|  | Ep. 1: Spring Dawn at Su Causeway (English) | 本地 MP4 |
+|  | Ep. 2: Orioles Singing in the Willows (English) | 本地 MP4 |
+|  | Ep. 3: Viewing Fish at Flower Harbor (English) | 本地 MP4 |
+|  | Ep. 4: Breeze-Ruffled Lotus at Quyuan Garden (English) | 本地 MP4 |
+|  | Ep. 5: Autumn Moon over the Calm Lake (English) | 本地 MP4 |
+|  | Ep. 6: Three Pools Mirroring the Moon (English) | 本地 MP4 |
+|  | Ep. 7: Twin Peaks Piercing the Clouds (English) | 本地 MP4 |
+|  | Ep. 8: Leifeng Pagoda in the Evening Glow (English) | 本地 MP4 |
+|  | Ep. 9: Evening Bell at Nanping Hill (English) | 本地 MP4 |
+|  | Ep. 10: Remnant Snow on Broken Bridge (English) | 本地 MP4 |
 
 ## 🚀 如何在本地运行
 1. 克隆或下载本仓库至本地电脑。
