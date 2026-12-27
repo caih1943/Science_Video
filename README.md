@@ -16,7 +16,7 @@ Science_Video/
 └── videos/            # 影片 MP4 文件目录（含系列子文件夹）
 ```
 
-## 🎥 视频内容列表 (共 243 个精选视频)
+## 🎥 视频内容列表 (共 277 个精选视频)
 
 | 视频分类 | 视频名称 | 播放源 |
 | :--- | :--- | :--- |
@@ -86,6 +86,7 @@ Science_Video/
 |  | 《岳阳楼记》逐句逐字版 第3集：霪雨之悲 | 本地 MP4 |
 |  | 《岳阳楼记》逐句逐字版 第4集：春和之喜 | 本地 MP4 |
 |  | 《岳阳楼记》逐句逐字版 第5集：先忧后乐 | 本地 MP4 |
+|  | 《醉翁亭记》——欧阳修（全文朗读珍藏版） | 本地 MP4 |
 | **滕王阁序系列** | 《滕王阁序》全文朗诵与意境画卷 | 本地 MP4 |
 |  | 《滕王阁序》讲解第一集：洪都胜饯 | 本地 MP4 |
 |  | 《滕王阁序》讲解第二集：秋日登阁 | 本地 MP4 |
@@ -203,6 +204,7 @@ Science_Video/
 |  | 古典音乐赏析（十四）：海顿《小夜曲》 | 本地 MP4 |
 |  | 古典音乐赏析（十五）：肖邦《钢琴名曲》 | 本地 MP4 |
 |  | 古典音乐赏析（十六）：圣桑《天鹅》 | 本地 MP4 |
+|  | 古典音乐赏析（十七）：舒曼《梦幻曲》（15分钟全曲导聆版） | 本地 MP4 |
 | **健康项目** | 健康跟练：防跌倒每日 3 到 5 分钟跟着练 | 本地 MP4 |
 |  | 扶墙踮脚跟练：每天 3 分钟激活下肢循环 | 本地 MP4 |
 |  | 防跌倒跟练（亲身经历版）：每天 3 到 5 分钟 | 本地 MP4 |
@@ -227,6 +229,38 @@ Science_Video/
 | **科学先驱** | 《中国近代科学先驱》第一集：竺可桢 | 本地 MP4 |
 |  | Pioneers of Modern Chinese Science Ep. 1: Zhu Kezhen (English) | 本地 MP4 |
 | **好文欣赏** | 《颐和园》——林徽因（好文欣赏系列 一） | 本地 MP4 |
+|  | 《背影》——朱自清（好文欣赏系列 二） | 本地 MP4 |
+|  | 《再别康桥》——徐志摩（好文欣赏系列 三） | 本地 MP4 |
+|  | 《故都的秋》——郁达夫（好文欣赏系列 四） | 本地 MP4 |
+|  | 《荷塘月色》——朱自清（好文欣赏系列 五） | 本地 MP4 |
+|  | 《醉翁亭记》——欧阳修（好文欣赏系列 六） | 本地 MP4 |
+|  | 《岳阳楼记》——范仲淹（好文欣赏系列 七） | 本地 MP4 |
+|  | 《桃花源记》——陶渊明（好文欣赏系列 八） | 本地 MP4 |
+|  | 《热爱生命》——米歇尔·德·蒙田（好文欣赏系列 九） | 本地 MP4 |
+|  | 《论读书》——弗朗西斯·培根（好文欣赏系列 十） | 本地 MP4 |
+|  | 《贝多芬百年祭》——乔治·萧伯纳（好文欣赏系列 十一） | 本地 MP4 |
+|  | 《人是一根能思想的苇草》——布莱士·帕斯卡（好文欣赏系列 十二） | 本地 MP4 |
+|  | 《从百草园到三味书屋》——鲁迅（好文欣赏系列 十三） | 本地 MP4 |
+|  | 《世间最美的坟墓》——斯蒂芬·茨威格（好文欣赏系列 十四） | 本地 MP4 |
+|  | Ep. 1: The Summer Palace — Lin Huiyin (English) | 本地 MP4 |
+|  | Ep. 2: The Sight of Father's Back — Zhu Ziqing (English) | 本地 MP4 |
+|  | Ep. 3: Saying Goodbye to Cambridge Again — Xu Zhimo (English) | 本地 MP4 |
+|  | Ep. 4: Autumn in the Old Capital — Yu Dafu (English) | 本地 MP4 |
+|  | Ep. 5: Moonlight over the Lotus Pond — Zhu Ziqing (English) | 本地 MP4 |
+|  | Ep. 6: The Old Drunkard's Pavilion — Ouyang Xiu (English) | 本地 MP4 |
+|  | Ep. 7: Account of Yueyang Tower — Fan Zhongyan (English) | 本地 MP4 |
+|  | Ep. 8: The Peach Blossom Spring — Tao Yuanming (English) | 本地 MP4 |
+|  | Ep. 9: On Experience — Michel de Montaigne (English) | 本地 MP4 |
+|  | Ep. 9 (Extended): On Loving Life — Michel de Montaigne (English) | 本地 MP4 |
+|  | Ep. 10: Of Studies — Francis Bacon (English) | 本地 MP4 |
+|  | Ep. 11: Beethoven's Centenary — George Bernard Shaw (English) | 本地 MP4 |
+|  | Ep. 11 (Extended): Beethoven's Centenary — George Bernard Shaw (English) | 本地 MP4 |
+|  | Ep. 12: Man Is a Thinking Reed — Blaise Pascal (English) | 本地 MP4 |
+|  | Ep. 13: From Hundred-Plant Garden to Three-Flavor Study — Lu Xun (English) | 本地 MP4 |
+|  | Ep. 14: The Most Beautiful Grave in the World — Stefan Zweig (English) | 本地 MP4 |
+| **人物介绍** | 《安妮·卡森：白天教古希腊语，晚上写诗的诺奖得主》 | 本地 MP4 |
+|  | 《安妮·卡森：白天教古希腊语，晚上写诗的诺奖得主》（精简版） | 本地 MP4 |
+|  | Anne Carson: Teaching Ancient Greek by Day, Writing Poetry by Night (English) | 本地 MP4 |
 | **燕京八景** | 第一集：蓟门烟树（升级版） | 本地 MP4 |
 |  | 第二集：卢沟晓月（升级版） | 本地 MP4 |
 |  | 第三集：金台夕照（升级版） | 本地 MP4 |

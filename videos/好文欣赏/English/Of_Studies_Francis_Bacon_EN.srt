@@ -1,0 +1,293 @@
+1
+00:00:03,500 --> 00:00:05,054
+In fifteen ninety-seven,
+
+2
+00:00:05,054 --> 00:00:10,436
+thirty-six-year-old Francis Bacon published a
+slim book of essays opening with Of Studies.
+
+3
+00:00:10,436 --> 00:00:14,653
+Over nearly thirty years of political rise,
+fall, and quiet reflection,
+
+4
+00:00:14,653 --> 00:00:19,307
+he expanded and polished the work into
+its final sixteen twenty-five edition.
+
+5
+00:00:19,307 --> 00:00:24,907
+Though barely two hundred and fifty words long,
+Of Studies reads like a finely machined clock—
+
+6
+00:00:24,907 --> 00:00:29,811
+almost every sentence has endured for
+four centuries as a timeless aphorism.
+
+7
+00:00:30,898 --> 00:00:34,961
+What makes Bacon so refreshing is
+his complete lack of pretension.
+
+8
+00:00:34,961 --> 00:00:39,284
+Rather than telling us to grind through
+every volume from cover to cover,
+
+9
+00:00:39,284 --> 00:00:41,950
+he divides books into three practical kinds:
+
+10
+00:00:41,950 --> 00:00:46,778
+those to be tasted, those to be swallowed,
+and the rare few to be chewed and digested.
+
+11
+00:00:46,778 --> 00:00:52,110
+Reading is not for contradicting or blindly believing,
+but for weighing and considering.
+
+12
+00:00:52,110 --> 00:00:57,226
+Four hundred years ago,
+he even warned against relying solely on distilled summaries—
+
+13
+00:00:57,226 --> 00:01:00,108
+likening them to flat, lifeless distilled water—
+
+14
+00:01:00,108 --> 00:01:04,177
+an insight that feels remarkably
+sharp in our age of quick takes.
+
+15
+00:01:05,280 --> 00:01:10,480
+In the second half of the essay,
+Bacon sketches his famous triangle of mental growth:
+
+16
+00:01:10,480 --> 00:01:15,210
+reading makes a full mind,
+conversation a ready mind, and writing an exact mind.
+
+17
+00:01:15,210 --> 00:01:18,684
+Then he treats each discipline like a physical exercise—
+
+18
+00:01:18,684 --> 00:01:23,193
+mathematics for wandering attention,
+philosophy for fine distinctions,
+
+19
+00:01:23,193 --> 00:01:25,706
+legal cases for drawing sharp analogies.
+
+20
+00:01:25,706 --> 00:01:29,918
+To Bacon,
+learning was never an ornament tucked away in an ivory tower,
+
+21
+00:01:29,918 --> 00:01:34,797
+but a practical instrument for shaping
+character and curing habits of thought.
+
+22
+00:01:34,797 --> 00:01:38,373
+Let us now hear the complete sixteen twenty-five essay.
+
+23
+00:01:45,186 --> 00:01:48,839
+Studies serve for delight, for ornament, and for ability.
+
+24
+00:01:48,839 --> 00:01:54,479
+Their chief use for delight is in privateness and retiring;
+for ornament, is in discourse;
+
+25
+00:01:54,479 --> 00:01:58,496
+and for ability,
+is in the judgment and disposition of business.
+
+26
+00:01:58,496 --> 00:02:02,976
+For expert men can execute,
+and perhaps judge of particulars, one by one;
+
+27
+00:02:02,976 --> 00:02:07,225
+but the general counsels,
+and the plots and marshalling of affairs,
+
+28
+00:02:07,225 --> 00:02:09,620
+come best from those that are learned.
+
+29
+00:02:09,620 --> 00:02:15,336
+To spend too much time in studies is sloth;
+to use them too much for ornament is affectation;
+
+30
+00:02:15,336 --> 00:02:19,430
+to make judgment wholly by their
+rules is the humour of a scholar.
+
+31
+00:02:19,430 --> 00:02:22,829
+They perfect nature, and are perfected by experience:
+
+32
+00:02:22,829 --> 00:02:27,542
+for natural abilities are like natural plants,
+that need pruning by study;
+
+33
+00:02:27,542 --> 00:02:31,790
+and studies themselves do give
+forth directions too much at large,
+
+34
+00:02:31,790 --> 00:02:34,340
+except they be bounded in by experience.
+
+35
+00:02:34,340 --> 00:02:38,897
+Crafty men contemn studies,
+simple men admire them, and wise men use them;
+
+36
+00:02:38,897 --> 00:02:45,404
+for they teach not their own use; but that is a wisdom
+without them, and above them, won by observation.
+
+37
+00:02:46,720 --> 00:02:51,409
+Read not to contradict and confute;
+nor to believe and take for granted;
+
+38
+00:02:51,409 --> 00:02:55,048
+nor to find talk and discourse; but to weigh and consider.
+
+39
+00:02:55,048 --> 00:03:00,745
+Some books are to be tasted, others to be swallowed,
+and some few to be chewed and digested:
+
+40
+00:03:00,745 --> 00:03:03,672
+that is, some books are to be read only in parts;
+
+41
+00:03:03,672 --> 00:03:10,081
+others to be read, but not curiously; and some few
+to be read wholly, and with diligence and attention.
+
+42
+00:03:10,081 --> 00:03:14,749
+Some books also may be read by deputy,
+and extracts made of them by others;
+
+43
+00:03:14,749 --> 00:03:20,129
+but that would be only in the less important arguments,
+and the meaner sort of books;
+
+44
+00:03:20,129 --> 00:03:24,968
+else distilled books are like common distilled waters,
+flashy things.
+
+45
+00:03:26,270 --> 00:03:31,494
+Reading maketh a full man;
+conference a ready man; and writing an exact man.
+
+46
+00:03:31,494 --> 00:03:36,106
+And therefore, if a man write little,
+he had need have a great memory;
+
+47
+00:03:36,106 --> 00:03:39,522
+if he confer little, he had need have a present wit;
+
+48
+00:03:39,522 --> 00:03:45,158
+and if he read little, he had need have much cunning,
+to seem to know that he doth not.
+
+49
+00:03:45,158 --> 00:03:49,428
+Histories make men wise;
+poets witty; the mathematics subtle;
+
+50
+00:03:49,428 --> 00:03:54,552
+natural philosophy deep; moral grave;
+logic and rhetoric able to contend.
+
+51
+00:03:54,552 --> 00:03:59,328
+Abeunt studia in mores—studies
+pass into and influence manners.
+
+52
+00:04:00,636 --> 00:04:05,886
+Nay, there is no stond or impediment in the
+wit but may be wrought out by fit studies,
+
+53
+00:04:05,886 --> 00:04:09,730
+like as diseases of the body
+may have appropriate exercises.
+
+54
+00:04:09,730 --> 00:04:14,342
+Bowling is good for the stone and reins;
+shooting for the lungs and breast;
+
+55
+00:04:14,342 --> 00:04:18,340
+gentle walking for the stomach;
+riding for the head; and the like.
+
+56
+00:04:18,340 --> 00:04:22,030
+So if a man's wit be wandering,
+let him study the mathematics;
+
+57
+00:04:22,030 --> 00:04:27,257
+for in demonstrations,
+if his wit be called away never so little, he must begin again.
+
+58
+00:04:27,257 --> 00:04:32,561
+If his wit be not apt to distinguish or find differences,
+let him study the schoolmen;
+
+59
+00:04:32,561 --> 00:04:36,020
+for they are cymini sectores—splitters of cumin seeds.
+
+60
+00:04:36,020 --> 00:04:38,250
+If he be not apt to beat over matters,
+
+61
+00:04:38,250 --> 00:04:43,785
+and to call up one thing to prove and illustrate another,
+let him study the lawyers' cases.
+
+62
+00:04:43,785 --> 00:04:47,417
+So every defect of the mind may have a special receipt.
